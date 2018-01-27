@@ -10,7 +10,8 @@ Repository:
            <id>hetznercloud-api</id>
            <url>https://maven.tomsdevsn.me/repository/hetznercloud-api/</url>
     </repository>
-</repositories>```
+</repositories>
+```
 
 Dependency:
 
@@ -22,7 +23,8 @@ Dependency:
         <version>0.1</version>
         <scope>compile</scope>
     </dependency>
-</dependencies>```
+</dependencies>
+```
 
 ### Gradle
 
