@@ -1,4 +1,4 @@
-To initialize the API into your project, you'll have to import the dependency with Maven or Gradle.
+To initialize the integration into your project, you'll have to import the dependency with Maven or Gradle.
 
 ### Maven
 
