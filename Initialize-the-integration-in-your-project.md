@@ -41,3 +41,17 @@ dependencies({
     compile "me.tomsdevsn:hetznercloud-api:0.4"
 })
 ```
+
+### Getting started in your project
+
+To use the integration, you'll have to initialize an instance.
+
+Create an instance in your Main/Bootstrap class and initialize it.
+```Java
+  private static HetznerCloudAPI cloudAPI;
+  
+  private static void initializeCloudAPI(String token) {
+    if (token == null) System.exit(1);
+    cloudAPI = new HetznerCloudAPI(token);
+  }
+```
