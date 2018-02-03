@@ -1,4 +1,4 @@
-### Get Servers
+# Get Servers
 
 ## Get all Servers
 
