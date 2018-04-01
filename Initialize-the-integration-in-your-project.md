@@ -20,7 +20,7 @@ Dependency:
     <dependency>
         <groupId>me.tomsdevsn</groupId>
         <artifactId>hetznercloud-api</artifactId>
-        <version>1.1.1</version>
+        <version>2.1.0</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
@@ -38,7 +38,7 @@ repositories({
 })
 
 dependencies({
-    compile "me.tomsdevsn:hetznercloud-api:1.1.1"
+    compile "me.tomsdevsn:hetznercloud-api:2.1.0"
 })
 ```
 
