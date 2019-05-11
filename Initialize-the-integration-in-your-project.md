@@ -4,15 +4,6 @@ To initialize the integration into your project, you'll have to import the depen
 
 Repository:
 
-```xml
-<repositories>
-    <repository>
-           <id>hetznercloud-api</id>
-           <url>https://maven.tomsdevsn.me/repository/hetznercloud-api/</url>
-    </repository>
-</repositories>
-```
-
 Dependency:
 
 ```xml
@@ -20,7 +11,7 @@ Dependency:
     <dependency>
         <groupId>me.tomsdevsn</groupId>
         <artifactId>hetznercloud-api</artifactId>
-        <version>2.1.0</version>
+        <version>2.6.1</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
@@ -32,13 +23,11 @@ You have to edit the `build.gradle`
 
 ```
 repositories({
-    maven {
-        url 'https://maven.tomsdevsn.me/repository/hetznercloud-api/'
-    }
+    mavenCentral()
 })
 
 dependencies({
-    compile "me.tomsdevsn:hetznercloud-api:2.1.0"
+    compile "me.tomsdevsn:hetznercloud-api:2.6.1"
 })
 ```
 
